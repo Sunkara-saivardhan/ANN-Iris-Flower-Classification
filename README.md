@@ -1,48 +1,44 @@
 # ANN Iris Flower Classification
 
-This project uses an Artificial Neural Network (ANN) built with TensorFlow/Keras to classify Iris flowers into three different species based on their sepal and petal measurements.
+A TensorFlow/Keras notebook that maps four flower measurements to one of three Iris species.
 
-## Project Overview
+## Problem
 
-The Iris dataset contains measurements of Iris flowers, including:
+Classify Iris flowers as setosa, versicolor, or virginica using sepal and petal length and width.
 
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
+## Tech stack
 
-The objective of this project is to train an Artificial Neural Network to classify each flower into one of three species:
+Python, Jupyter, TensorFlow/Keras, pandas, NumPy, scikit-learn, Matplotlib, seaborn
 
-- Setosa
-- Versicolor
-- Virginica
+## Features
 
-This project demonstrates the basic workflow of building and training an ANN for a multi-class classification problem.
+Encode species labels, prepare the features, and train a multiclass neural network.
 
-## Dataset
+## Approach
 
-The project uses the Iris dataset containing:
+The workflow uses the Iris dataset of 150 samples and four features. See the notebook for training and evaluation.
 
-- 150 samples
-- 4 input features
-- 3 target classes
+## Run locally
 
-### Features
+Clone the repository and create a virtual environment.
 
-| Feature | Description |
-|---|---|
-| Sepal Length | Length of the sepal |
-| Sepal Width | Width of the sepal |
-| Petal Length | Length of the petal |
-| Petal Width | Width of the petal |
+```bash
+git clone https://github.com/Sunkara-saivardhan/ANN-Iris-Flower-Classification.git
+cd ANN-Iris-Flower-Classification
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt jupyterlab
+python -m jupyterlab
+```
 
-### Target
+Open `ANN.ipynb`. Supply `iris.csv` separately. The data-loading cell expects `/content/iris.csv` for Colab. For local execution, point the cell in your working copy at your CSV and run the cells in order.
 
-The target variable is `species`.
+## Project structure
 
-The categorical species labels are converted into numerical labels:
+`ANN.ipynb` contains data preparation and training. `requirements.txt` lists the project dependencies.
 
-```text
-Setosa      → 0
-Versicolor  → 1
-Virginica   → 2
+## Screenshot
+
+<!-- Add a screenshot in docs/ or assets/ and link it here. -->
+
+_Model evaluation or species comparison plot to be added._
